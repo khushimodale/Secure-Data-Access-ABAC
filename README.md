@@ -1,26 +1,54 @@
-Secure Data Access Layer using ABAC
+# Calibrated Probability Scoring Model
 
-Project Overview
+## Project Overview
+This project develops machine learning models
+that generate calibrated probability scores.
 
-This project implements a secure data access layer using Attribute-Based Access Control (ABAC) for a multi-tenant analytics platform.
+## Objectives
+- Generate probability predictions.
+- Train two classification models.
+- Apply probability calibration.
+- Evaluate calibration using ECE.
+- Visualize results using reliability diagrams.
 
-Features
+## Models
+1. Logistic Regression
+2. Random Forest Classifier
 
-* User-based access control
-* Resource-level permissions
-* Read, Write and Delete operations
-* Attribute-based authorization
-* Audit logging
-* Access Allow and Deny decisions
+## Calibration Techniques
+1. Platt Scaling (Sigmoid)
+2. Isotonic Regression
 
-Technologies Used
+## Dataset
+Breast Cancer Wisconsin Dataset
+from Scikit-learn.
 
-* Python
-* ABAC
-* Pytest
+## Evaluation
+Expected Calibration Error (ECE)
+Reliability Diagram
+Probability Distribution Comparison
 
-Project Files
+## Technologies
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
 
-* main.py
-* data.py
-* test_abac.py
+## How to Run
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Run the project:
+
+python main.py
+
+## Results
+Logistic Regression achieved the lowest
+ECE in this experiment.
+
+## Author
+Your Name
